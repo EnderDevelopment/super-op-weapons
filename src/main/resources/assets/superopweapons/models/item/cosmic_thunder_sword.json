@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "superopweapons:item/cosmic_thunder_sword"
+  }
+}
